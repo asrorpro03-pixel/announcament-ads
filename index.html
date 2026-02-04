@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asrorbek Course Program</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #020617;
+      --card: #0f172a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #1e293b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0a1225);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 50px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header h1 span {
+      color: var(--accent);
+    }
+
+    header p {
+      margin-top: 15px;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 18px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .info {
+      margin-top: 40px;
+      padding: 25px;
+      border-radius: 18px;
+      background: #081028;
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .info h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .info p {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    /* Contact Button */
+    .contact {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: var(--accent);
+      color: #020617;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 14px;
+      transition: 0.3s;
+      font-size: 1.05rem;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Welcome to <span>Asrorbek</span>'s Course</h1>
+    <p>
+      This professional course will help you master <b>5 important subjects</b> in just
+      <b>2 months</b>.  
+      Study only <b>2 hours every day</b> and become highly skilled.
+    </p>
+  </header>
+
+  <!-- SUBJECTS -->
+  <section>
+    <h2>📚 Course Subjects (5)</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>1. Cybersecurity Basics</h3>
+        <p>Learn security fundamentals, ethical hacking concepts, and online safety.</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Networking & WiFi</h3>
+        <p>Understand networks, WiFi security, routers, and penetration testing basics.</p>
+      </div>
+
+      <div class="card">
+        <h3>3. Web Development</h3>
+        <p>Create modern websites using HTML, CSS, and portfolio projects.</p>
+      </div>
+
+      <div class="card">
+        <h3>4. Graphic & Design Skills</h3>
+        <p>Design logos, banners, flyers, and minimal UI professionally.</p>
+      </div>
+
+      <div class="card">
+        <h3>5. Freelancing & Career Growth</h3>
+        <p>Learn how to get clients, build gigs, and earn online successfully.</p>
+      </div>
+
+    </div>
+
+    <!-- INFO BOX -->
+    <div class="info">
+      <h3>⏳ Study Plan</h3>
+      <p>
+        ✅ Duration: <b>2 Months</b><br>
+        ✅ Daily Study: <b>2 Hours</b><br>
+        ✅ Result: You will learn all subjects professionally and confidently.
+      </p>
+    </div>
+
+    <!-- CONTACT BUTTON -->
+    <div class="contact">
+      <h2>📩 Contact Me</h2>
+      <a class="btn" href="https://t.me/macuser0m" target="_blank">
+        Bog‘lanish (Telegram)
+      </a>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Asrorbek Course Program | Blue & Black Minimal Theme
+  </footer>
+
+</body>
+</html>
